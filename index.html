@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SPRINT — research program of Star Truck Space</title>
-<meta name="description" content="SPRINT researches what fusion propulsion needs: D–T energy balance, the D–D cascade, checks against PLX and NIF data, and a GPU computing program.">
+<title>Star Truck Space — pulsed fusion from simulation to spaceflight</title>
+<meta name="description" content="Star Truck Space develops pulsed fusion in three products: a GPU simulation and AI platform, a deuterium power and isotope plant, and SPRINT space propulsion.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='6' fill='%2304070F'/%3E%3Ccircle cx='13' cy='13' r='6.5' fill='none' stroke='%233B6CF6' stroke-width='2'/%3E%3Ccircle cx='13' cy='13' r='2.6' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
@@ -14,8 +14,8 @@
 <header class="site-header">
   <a class="logo" href="index.html" aria-label="Star Truck Space home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-width="1.6"/><circle cx="13" cy="13" r="6.5" fill="none" stroke="#3B6CF6" stroke-width="2"/><circle cx="13" cy="13" r="2.6" fill="currentColor"/></svg>Star Truck space</a>
   <nav class="nav" aria-label="Main navigation">
-    <a class="nav__link" href="index.html#program">Program</a>
-    <a class="nav__link" href="index.html#engine">Engine</a>
+    <a class="nav__link" href="index.html#products">Products</a>
+    <a class="nav__link" href="index.html#program">Research</a>
     <a class="nav__link" href="index.html#principles">Principles</a>
     <a class="btn btn--white" href="index.html#contact">Contact</a>
   </nav>
@@ -27,20 +27,35 @@
   </div>
   
   <div class="cover__body">
-    <p class="eyebrow">Star Truck Space · SPRINT research program</p>
-    <h1>Pulsed fusion propulsion, modeled from first principles</h1>
-    <p class="sub">We model a single pulsed fusion engine with a magnetic nozzle, from the fusion burn to directed exhaust, and check our assumptions against published experimental data.</p>
+    <p class="eyebrow">Star Truck Space</p>
+    <h1>Pulsed fusion, from simulation to spaceflight</h1>
+    <p class="sub">One pulsed fusion core, developed in three products: a GPU simulation and AI platform, a deuterium power and isotope plant on the ground, and the SPRINT engine for travel across the Solar System.</p>
   </div>
   <span class="scroll-cue" aria-hidden="true"></span>
 </section>
 
 <main id="main">
-  <section class="section" id="program">
+  <section class="section" id="products">
     <div class="grid">
-      <p class="label">Research directions</p>
+      <p class="label">Products</p>
       <div>
-        <h2 class="h2 reveal">Four workstreams, one question: is pulsed fusion propulsion viable?</h2>
-        <p class="lead reveal">Each workstream addresses an open problem that decides the answer, and separates established physics from working assumptions.</p>
+        <h2 class="h2 reveal">Three products built on one pulsed fusion core.</h2>
+        <p class="lead reveal">Each product is useful on its own and de-risks the next: the simulation platform designs the core, the ground plant proves it, and the engine takes it to space.</p>
+        <ul class="rows">
+      <li class="row"><a href="simulation.html" data-i="3"><span class="row__n">01</span><span><span class="row__t">Fusion Simulation &amp; AI Platform</span><span class="row__s">Radiation hydrodynamics, plasma kinetics and neutron transport on GPUs, with physics-informed AI surrogates for fast design scans</span><span class="row__tag">In development · in use internally</span></span><span class="row__more">Learn more <span aria-hidden="true">→</span></span></a></li>
+      <li class="row"><a href="power.html" data-i="1"><span class="row__n">02</span><span><span class="row__t">D–D Fusion Power &amp; Isotope Plant</span><span class="row__s">Electricity from deuterium, with tritium and helium-3 as a second product; the ground proof of concept for our fusion core</span><span class="row__tag">Concept · energy-balance modeling</span></span><span class="row__more">Learn more <span aria-hidden="true">→</span></span></a></li>
+      <li class="row"><a href="propulsion.html" data-i="0"><span class="row__n">03</span><span><span class="row__t">SPRINT space propulsion</span><span class="row__s">A pulsed fusion engine with a water plasma liner and a magnetic nozzle, refuelled with water found across the Solar System</span><span class="row__tag">Concept · physics design</span></span><span class="row__more">Learn more <span aria-hidden="true">→</span></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="program" style="padding-top:0">
+    <div class="grid">
+      <p class="label">Research notes</p>
+      <div>
+        <h2 class="h2 reveal">The open problems we study first.</h2>
+        <p class="lead reveal">Each note addresses a question that decides whether the products can work, and separates established physics from working assumptions.</p>
         <ul class="rows">
       <li class="row"><a href="dt.html" data-i="0"><span class="row__n">01</span><span><span class="row__t">D–T energy balance</span><span class="row__s">Neutrons carry most of the D–T fusion energy and cannot be directed magnetically. We study how much of it a propellant liner can recover.</span><span class="row__tag">Core problem</span></span><span class="row__more">Learn more <span aria-hidden="true">→</span></span></a></li>
       <li class="row"><a href="dd.html" data-i="1"><span class="row__n">02</span><span><span class="row__t">D–D cascade</span><span class="row__s">An advanced fuel cycle with abundant fuel and a larger charged-particle fraction, constrained by demanding ignition conditions</span><span class="row__tag">Advanced fuel cycle</span></span><span class="row__more">Learn more <span aria-hidden="true">→</span></span></a></li>
@@ -136,7 +151,7 @@
         <div>
           <h3 style="margin:0;font-size:1.5rem;font-weight:600">Igor Srebnitskiy</h3>
           <p style="margin:4px 0 0;color:var(--blue);font-weight:600">Founder, Star Truck Space</p>
-          <p class="lead" style="margin-top:14px">Igor founded Star Truck Space to pursue fast interplanetary transport through fusion propulsion. A long-time technologist with deep roots in engineering and computing, he leads the program’s research direction and modeling work.</p>
+          <p class="lead" style="margin-top:14px">Igor founded Star Truck Space to develop pulsed fusion for clean energy and isotopes on Earth and for fast transport in space. A long-time technologist with deep roots in engineering and computing, he leads the program’s research direction and modeling work.</p>
           <p class="lead">The program is seeking a plasma physics advisor. <a href="mailto:igor@startruckspace.com?subject=Plasma%20physics%20advisor">Get in touch</a></p>
         </div>
       </div>
@@ -148,14 +163,14 @@
       <p class="label">Partnerships</p>
       <div>
         <h2 class="h2 reveal">We are seeking partners for the next research phase.</h2>
-        <p class="lead reveal">SPRINT is currently self-funded and at an early research stage. Partnerships will fund GPU-based simulation, scientific advisory work and the publication of open technical notes.</p>
+        <p class="lead reveal">Star Truck Space is self-funded and at an early research stage. Partnerships will fund GPU-based simulation, scientific advisory work, the first bench experiments and the publication of open technical notes.</p>
         <div class="life__rows" style="margin-top:36px">
           <div class="life__row reveal"><small>01</small><h3>Compute</h3><p>GPU time and cloud credits for plasma-jet ensembles and neutron-transport simulation.</p></div>
           <div class="life__row reveal"><small>02</small><h3>Research collaboration</h3><p>Plasma physics groups to review the models and co-author technical notes.</p></div>
           <div class="life__row reveal"><small>03</small><h3>Grants and investment</h3><p>Funding for the simulation phase and a small core research team.</p></div>
         </div>
         <div class="actions">
-          <a class="btn btn--dark" href="mailto:igor@startruckspace.com?subject=SPRINT%20partnership">Get in touch <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn--dark" href="mailto:igor@startruckspace.com?subject=Star%20Truck%20Space%20partnership">Get in touch <span class="arr" aria-hidden="true">→</span></a>
           <a class="link" href="mailto:igor@startruckspace.com">igor@startruckspace.com</a>
         </div>
       </div>
@@ -166,12 +181,12 @@
 <footer class="footer">
   <div class="footer__media" aria-hidden="true"><img src="assets/img/dd.webp" alt="" loading="lazy"></div>
   <div class="footer__inner">
-    <p class="footer__claim">Star Truck Space<br><span style="font-size:.6em;font-weight:500;opacity:.8">Pulsed fusion propulsion research</span></p>
-    <div><h4>Program</h4><ul><li><a href="dt.html">D–T energy balance</a></li><li><a href="dd.html">D–D cascade</a></li><li><a href="experiments.html">Experiments</a></li><li><a href="computing.html">Computing</a></li></ul></div>
-    <div><h4>Project</h4><ul><li><a href="index.html#engine">Engine</a></li><li><a href="index.html#principles">Principles</a></li><li><a href="index.html#contact">Partner with us</a></li></ul></div>
+    <p class="footer__claim">Star Truck Space<br><span style="font-size:.6em;font-weight:500;opacity:.8">Pulsed fusion: simulation, power, propulsion</span></p>
+    <div><h4>Products</h4><ul><li><a href="simulation.html">Simulation &amp; AI platform</a></li><li><a href="power.html">Fusion power &amp; isotope plant</a></li><li><a href="propulsion.html">SPRINT space propulsion</a></li></ul></div>
+    <div><h4>Research</h4><ul><li><a href="dt.html">D–T energy balance</a></li><li><a href="dd.html">D–D cascade</a></li><li><a href="experiments.html">Experiments</a></li><li><a href="computing.html">Computing</a></li><li><a href="index.html#contact">Partner with us</a></li></ul></div>
     <div><h4>Contact</h4><ul><li><a href="mailto:igor@startruckspace.com">igor@startruckspace.com</a></li><li><a href="https://startruckspace.com">startruckspace.com</a></li></ul></div>
   </div>
-  <div class="footer__base"><span>© 2026 Star Truck Space · Israel</span><span>SPRINT research program</span></div>
+  <div class="footer__base"><span>© 2026 Star Truck Space · Israel</span><span>Fusion simulation · power · propulsion</span></div>
 </footer>
 <script src="assets/js/site.js"></script>
 </body>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fusion Simulation & AI Platform — Star Truck Space</title>
+<meta name="description" content="GPU fusion simulations and physics-informed AI surrogate models: the design engine behind our reactor and propulsion work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='6' fill='%2304070F'/%3E%3Ccircle cx='13' cy='13' r='6.5' fill='none' stroke='%233B6CF6' stroke-width='2'/%3E%3Ccircle cx='13' cy='13' r='2.6' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Star Truck Space home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-width="1.6"/><circle cx="13" cy="13" r="6.5" fill="none" stroke="#3B6CF6" stroke-width="2"/><circle cx="13" cy="13" r="2.6" fill="currentColor"/></svg>Star Truck space</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="nav__link" href="index.html#products">Products</a>
+    <a class="nav__link" href="index.html#program">Research</a>
+    <a class="nav__link" href="index.html#principles">Principles</a>
+    <a class="btn btn--white" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<section class="cover" data-parallax style="--pos:50% 50%;--pos-m:72% 50%">
+  <div class="cover__frame">
+    <div class="cover__media"><img src="assets/img/computing.webp" alt="" fetchpriority="high"></div>
+    <div class="cover__shade"></div>
+  </div>
+  <p class="cover__note">Concept illustration</p>
+  <div class="cover__body">
+    <a class="back" href="index.html#products"><span aria-hidden="true">←</span> All products</a>
+    <p class="eyebrow">Star Truck Space · Product 01</p>
+    <h1>Fusion Simulation & AI Platform</h1>
+    <p class="sub">Physics codes and AI surrogate models that turn a fusion design question into an answer in hours, not months.</p>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<main id="main">
+  <section class="section">
+    <div class="grid">
+      <p class="label">What it is</p>
+      <div class="prose">
+        <h2 class="h2 reveal">The design engine behind everything we build.</h2>
+        <p>Before any hardware exists, every decision in a fusion system is a calculation. Our platform couples first-principles physics codes with neural-network surrogates trained on their output, so that thousands of design variants can be screened quickly and only the promising ones go to full simulation.</p>
+        <div class="stats">
+          <div class="stat"><b>Physics codes</b><span>1D and 2D radiation hydrodynamics with fusion burn, alpha heating and magnetized transport</span><em>in use</em></div>
+          <div class="stat"><b>Plasma kinetics</b><span>Particle-in-cell simulations of plasma detachment in magnetic nozzles (WarpX)</span><em>in use</em></div>
+          <div class="stat"><b>Neutron transport</b><span>Monte Carlo transport for liner, blanket and shield design</span><em>in use</em></div>
+          <div class="stat"><b>AI surrogates</b><span>Physics-informed models (NVIDIA PhysicsNeMo, PyTorch) trained on simulation data</span><em>in development</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="grid">
+      <p class="label">How it works</p>
+      <div class="prose">
+        <h2 class="h2 reveal">From a single run to a map of the design space.</h2>
+        <div class="table-wrap"><table class="table">
+          <tr><th>Layer</th><th>Method</th><th>What it answers</th></tr>
+          <tr><td>Target physics</td><td>Lagrangian 1D and GPU Eulerian 2D hydrodynamics</td><td>Does the target ignite, and how much energy does it release?</td></tr>
+          <tr><td>Exhaust physics</td><td>Hybrid particle-in-cell on GPUs</td><td>How much of the plasma leaves the nozzle as directed thrust?</td></tr>
+          <tr><td>Neutronics</td><td>Monte Carlo transport</td><td>Where does the neutron energy go, and how much fuel is bred?</td></tr>
+          <tr><td>Surrogates</td><td>Neural networks trained on the runs above</td><td>Fast scans of operating regimes and early rejection of weak designs</td></tr>
+        </table></div>
+        <p>Every result passes convergence checks and, where data exist, comparison with published experiments. We publish conclusions only when they hold up to these checks.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="grid">
+      <p class="label">Who it is for</p>
+      <div>
+        <h2 class="h2 reveal">Built for our programs, designed to serve others.</h2>
+        <div class="life__rows" style="margin-top:36px">
+          <div class="life__row reveal"><small>01</small><h3>Our reactor and engine</h3><p>All design choices in the power plant and the propulsion system are made on this platform.</p></div>
+          <div class="life__row reveal"><small>02</small><h3>Fusion research teams</h3><p>Fast surrogate scans for groups working on pulsed and magnetized-target fusion.</p></div>
+          <div class="life__row reveal"><small>03</small><h3>Compute partners</h3><p>Runs today on NVIDIA RTX; scaling to data-center GPUs through startup and research programs.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0"><div class="grid"><span></span><div><div class="next"><a class="link" href="index.html#products">← All products</a><a class="link" href="power.html">Fusion power & isotope plant →</a></div></div></div></section>
+</main>
+<footer class="footer">
+  <div class="footer__media" aria-hidden="true"><img src="assets/img/dd.webp" alt="" loading="lazy"></div>
+  <div class="footer__inner">
+    <p class="footer__claim">Star Truck Space<br><span style="font-size:.6em;font-weight:500;opacity:.8">Pulsed fusion: simulation, power, propulsion</span></p>
+    <div><h4>Products</h4><ul><li><a href="simulation.html">Simulation &amp; AI platform</a></li><li><a href="power.html">Fusion power &amp; isotope plant</a></li><li><a href="propulsion.html">SPRINT space propulsion</a></li></ul></div>
+    <div><h4>Research</h4><ul><li><a href="dt.html">D–T energy balance</a></li><li><a href="dd.html">D–D cascade</a></li><li><a href="experiments.html">Experiments</a></li><li><a href="computing.html">Computing</a></li><li><a href="index.html#contact">Partner with us</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="mailto:igor@startruckspace.com">igor@startruckspace.com</a></li><li><a href="https://startruckspace.com">startruckspace.com</a></li></ul></div>
+  </div>
+  <div class="footer__base"><span>© 2026 Star Truck Space · Israel</span><span>Fusion simulation · power · propulsion</span></div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
