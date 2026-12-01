@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Computing program — SPRINT</title>
-<meta name="description" content="Energy-balance models now, and GPU simulations of plasma-jet ensembles and neutron transport next.">
+<meta name="description" content="Our own 1D and 2D GPU codes for a current-driven liner, grid-convergence checks, and the path to supercomputer ensembles and AI surrogate models.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='6' fill='%2304070F'/%3E%3Ccircle cx='13' cy='13' r='6.5' fill='none' stroke='%233B6CF6' stroke-width='2'/%3E%3Ccircle cx='13' cy='13' r='2.6' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
@@ -30,7 +30,7 @@
     <a class="back" href="index.html#program"><span aria-hidden="true">←</span> All research notes</a>
     <p class="eyebrow">SPRINT · 04</p>
     <h1>Computing program</h1>
-    <p class="sub">Energy-balance models today. GPU simulation of plasma-jet implosions and neutron transport next.</p>
+    <p class="sub">Our own GPU codes for a current-driven liner today. Supercomputer ensembles and AI surrogate models next.</p>
   </div>
   <span class="scroll-cue" aria-hidden="true"></span>
 </section>
@@ -40,25 +40,27 @@
     <div class="grid">
       <p class="label">Now</p>
       <div class="prose">
-        <h2 class="h2 reveal">Energy-balance models.</h2>
-        <p>The first stage is simple energy-balance models on an ordinary computer. They do not simulate plasma; they check the concept for consistency: whether there is enough energy for the exhaust, where the rest goes, and which parameters are critical. These models will serve as checkpoints for the more complex simulations.</p>
+        <h2 class="h2 reveal">Our own GPU codes, checked before they are trusted.</h2>
+        <p>We write our own 1D and 2D codes for the hydrodynamics of a current-driven liner compressing a magnetized fuel target, with heat conduction and alpha-particle heating. They run on a local NVIDIA GPU and on cloud GPUs.</p>
+        <p>The current focus is numerical verification: grid convergence and mass and energy balance, before any parameter scan. The working design driver is now a current-driven liner; the plasma-jet array remains a research alternative. Simple energy-balance models are kept as consistency checks for the larger simulations.</p>
       </div>
     </div>
   </section>
   <section class="section" style="padding-top:0">
     <div class="grid">
-      <p class="label">Next stage · GPU</p>
+      <p class="label">Next · supercomputer</p>
       <div class="prose">
-        <h2 class="h2 reveal">From single simulations to statistical ensembles.</h2>
-        <p>A single run says nothing about robustness: we need hundreds of variants with scattered initial conditions. That takes GPUs.</p>
+        <h2 class="h2 reveal">From converged reference runs to fast design scans.</h2>
+        <p>A single run says nothing about robustness. Once the reference runs converge, we move to ensembles and to AI surrogate models.</p>
         <div class="table-wrap"><table class="table">
           <tr><th>Task</th><th>Method</th><th>What it gives</th></tr>
-          <tr><td>Plasma-jet ensembles</td><td>Particle-in-cell and hydrodynamics on GPUs, for example WarpX</td><td>How spread in jet speed and timing affects liner symmetry</td></tr>
-          <tr><td>Neutron transport</td><td>Monte Carlo, for example OpenMC</td><td>How much neutron energy the liner, shield and coils absorb</td></tr>
-          <tr><td>Surrogate models</td><td>Neural networks trained on the ensemble data</td><td>Fast scans of operating modes instead of long runs for every point</td></tr>
+          <tr><td>Converged reference runs</td><td>Finer 2D grids on supercomputer GPUs</td><td>A baseline that does not depend on the grid</td></tr>
+          <tr><td>Perturbation ensembles</td><td>Many runs with seeded surface perturbations</td><td>Tolerance on liner surface roughness</td></tr>
+          <tr><td>Neutron transport</td><td>Monte Carlo, for example OpenMC</td><td>Energy deposited in the liner, shield and coils</td></tr>
+          <tr><td>Surrogate models</td><td>Physics-informed networks, for example NVIDIA PhysicsNeMo, trained on converged runs</td><td>Fast scans of design and operating modes</td></tr>
         </table></div>
-        <p>For this stage we are looking for compute partners: startup programs and research access to supercomputers.</p>
-        <div class="actions"><a class="btn btn--dark" href="index.html#contact">Become a partner <span class="arr" aria-hidden="true">→</span></a></div>
+        <p>Compute for this stage comes from AWS Activate cloud credits and EuroHPC AI Factories access to the Leonardo supercomputer (CINECA). Results will be published as technical notes after independent review.</p>
+        <div class="actions"><a class="btn btn--dark" href="index.html#contact">Work with us <span class="arr" aria-hidden="true">→</span></a></div>
       </div>
     </div>
   </section>
