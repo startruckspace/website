@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical Progress — Star Truck Space</title>
+<meta name="description" content="SPRINT technical progress: in-house simulation codes, benchmark against a published high-gain design, milestones and the current high-fidelity campaign.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='6' fill='%2304070F'/%3E%3Ccircle cx='13' cy='13' r='6.5' fill='none' stroke='%233B6CF6' stroke-width='2'/%3E%3Ccircle cx='13' cy='13' r='2.6' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Star Truck Space home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-width="1.6"/><circle cx="13" cy="13" r="6.5" fill="none" stroke="#3B6CF6" stroke-width="2"/><circle cx="13" cy="13" r="2.6" fill="currentColor"/></svg>Star Truck space</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="nav__link" href="index.html#products">Products</a>
+    <a class="nav__link" href="index.html#program">Research</a>
+    <a class="nav__link" href="progress.html">Progress</a>
+    <a class="nav__link" href="index.html#principles">Principles</a>
+    <a class="btn btn--white" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<section class="cover" data-parallax style="--pos:50% 50%;--pos-m:72% 50%">
+  <div class="cover__frame">
+    <div class="cover__media"><img src="assets/img/computing.webp" alt="" fetchpriority="high"></div>
+    <div class="cover__shade"></div>
+  </div>
+  <p class="cover__note">Concept illustration</p>
+  <div class="cover__body">
+    <a class="back" href="index.html#program"><span aria-hidden="true">←</span> All research notes</a>
+    <p class="eyebrow">SPRINT · 05</p>
+    <h1>Technical progress</h1>
+    <p class="sub">The capabilities in place, the milestones reached and the work now underway in the SPRINT program.</p>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<main id="main">
+  <section class="section">
+    <div class="grid">
+      <p class="label">Capabilities in place</p>
+      <div class="prose">
+        <h2 class="h2 reveal">An in-house simulation stack, verified and running at supercomputer scale.</h2>
+        <div class="stats">
+          <div class="stat"><b>Physics codes</b><span>Proprietary 1D Lagrangian and 2D GPU codes for magnetized liner implosion, fusion burn and alpha heating</span><em>operational</em></div>
+          <div class="stat"><b>Verification</b><span>Conservation checks, checkpoint-restart reproducibility and checksummed code releases for every production run</span><em>operational</em></div>
+          <div class="stat"><b>Compute</b><span>Production runs on the Leonardo supercomputer (EuroHPC), Microsoft Azure, AWS and in-house NVIDIA GPUs</span><em>operational</em></div>
+          <div class="stat"><b>Simulation campaign</b><span>Hundreds of high-resolution 2D simulations completed across the target design space</span><em>ongoing</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="grid">
+      <p class="label">Benchmark</p>
+      <div class="prose">
+        <h2 class="h2 reveal">Benchmarked against a published high-gain design.</h2>
+        <p>The 2D code was benchmarked against the high-gain magnetized liner configuration published by Sandia National Laboratories. Energy coupling to the liner is consistent with the published result. The predicted fusion yield is lower than published, which places our design estimates on the conservative side.</p>
+        <p style="font-size:.9rem;color:var(--muted)">Reference: S. A. Slutz and R. A. Vesey, “High-Gain Magnetized Inertial Fusion,” <i>Physical Review Letters</i> 108, 025003 (2012). <a href="https://doi.org/10.1103/PhysRevLett.108.025003">doi:10.1103/PhysRevLett.108.025003</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="grid">
+      <p class="label">Milestones</p>
+      <div class="prose">
+        <h2 class="h2 reveal">From physics codes to a defined target design space.</h2>
+        <div class="table-wrap"><table class="table">
+          <tr><th>Milestone</th><th>Scope</th><th>Status</th></tr>
+          <tr><td>Simulation codes</td><td>1D and 2D codes for magnetized liner implosion with fusion burn, alpha heating and magnetized heat transport</td><td><span class="status status--done">Complete</span></td></tr>
+          <tr><td>Code verification</td><td>Mass and energy conservation and restart tests; production release frozen and checksummed</td><td><span class="status status--done">Complete</span></td></tr>
+          <tr><td>Published-design benchmark</td><td>Reproduction of the Sandia high-gain MagLIF configuration</td><td><span class="status status--done">Complete</span></td></tr>
+          <tr><td>Driver selection</td><td>Current-driven cylindrical liner selected over a plasma-jet driver on implosion uniformity</td><td><span class="status status--done">Complete</span></td></tr>
+          <tr><td>Target parameter study (1D)</td><td>Ignition threshold and optimal geometry across drive current, target radius and liner thickness</td><td><span class="status status--done">Complete</span></td></tr>
+          <tr><td>High-fidelity 2D campaign</td><td>Grid-converged runs and liner surface-tolerance maps for the selected targets</td><td><span class="status status--run">Underway</span></td></tr>
+          <tr><td>AI surrogate model</td><td>Physics-informed model trained on the 2D campaign for fast design scans</td><td><span class="status status--run">Underway</span></td></tr>
+          <tr><td>External review and publication</td><td>Independent review of models and results, followed by technical publication</td><td><span class="status">Next</span></td></tr>
+        </table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="grid">
+      <p class="label">Design basis</p>
+      <div>
+        <h2 class="h2 reveal">The reference configuration.</h2>
+        <div class="life__rows" style="margin-top:36px">
+          <div class="life__row reveal"><small>01</small><h3>Driver</h3><p>A pulsed electric current drives a cylindrical metal liner that compresses a magnetized fuel target.</p></div>
+          <div class="life__row reveal"><small>02</small><h3>Target</h3><p>A magnetized deuterium–tritium hot spot surrounded by a dense cryogenic fuel layer, the configuration used in published high-gain designs.</p></div>
+          <div class="life__row reveal"><small>03</small><h3>Sizing criterion</h3><p>Liner thickness and drive current are chosen together for tolerance to liner surface finish, the main manufacturing risk of liner-driven fusion.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="grid">
+      <p class="label">Disclosure</p>
+      <div>
+        <h2 class="h2 reveal">Quantitative results under NDA.</h2>
+        <p class="lead reveal">Gain, yield and tolerance figures are released publicly after grid convergence, tolerance analysis and independent review. A full technical briefing is available to qualified investors and research partners under a non-disclosure agreement.</p>
+        <div class="actions">
+          <a class="btn btn--dark" href="mailto:igor@startruckspace.com?subject=Star%20Truck%20Space%20technical%20briefing">Request a technical briefing <span class="arr" aria-hidden="true">→</span></a>
+          <a class="link" href="mailto:igor@startruckspace.com">igor@startruckspace.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0"><div class="grid"><span></span><div><div class="next"><a class="link" href="index.html#program">← All research notes</a><a class="link" href="computing.html">Computing program →</a></div></div></div></section>
+</main>
+<footer class="footer">
+  <div class="footer__media" aria-hidden="true"><img src="assets/img/dd.webp" alt="" loading="lazy"></div>
+  <div class="footer__inner">
+    <p class="footer__claim">Star Truck Space<br><span style="font-size:.6em;font-weight:500;opacity:.8">Pulsed fusion: simulation, power, propulsion</span></p>
+    <div><h4>Products</h4><ul><li><a href="simulation.html">Simulation &amp; AI platform</a></li><li><a href="power.html">Fusion power &amp; isotope plant</a></li><li><a href="propulsion.html">SPRINT space propulsion</a></li></ul></div>
+    <div><h4>Research</h4><ul><li><a href="dt.html">D–T energy balance</a></li><li><a href="dd.html">D–D cascade</a></li><li><a href="experiments.html">Experiments</a></li><li><a href="computing.html">Computing</a></li><li><a href="progress.html">Technical progress</a></li><li><a href="index.html#contact">Partner with us</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="mailto:igor@startruckspace.com">igor@startruckspace.com</a></li><li><a href="https://startruckspace.com">startruckspace.com</a></li></ul></div>
+  </div>
+  <div class="footer__base"><span>© 2026 Star Truck Space · Israel</span><span>Fusion simulation · power · propulsion</span></div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
