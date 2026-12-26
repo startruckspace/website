@@ -106,9 +106,19 @@
       });
       a.addEventListener('pointermove', function(e){ px = e.clientX; py = e.clientY; if(!praf) praf = requestAnimationFrame(pstep); });
     });
-    document.querySelector('.rows').addEventListener('pointerleave', function(){
+    function hidePreview(){
+      if(!shown) return;
       shown = false; preview.classList.remove('on'); if(!praf) praf = requestAnimationFrame(pstep);
-    });
+    }
+    /* the page has several lists: each one must hide the preview */
+    document.querySelectorAll('.rows').forEach(function(list){ list.addEventListener('pointerleave', hidePreview); });
+    /* scrolling moves the list away from a still cursor */
+    window.addEventListener('scroll', function(){
+      if(!shown) return;
+      var el = document.elementFromPoint(px, py);
+      if(!el || !el.closest('.rows')) hidePreview();
+    }, {passive:true});
+    window.addEventListener('blur', hidePreview);
   }
 
   /* ---- 6. D–T / D–D switch ---- */
