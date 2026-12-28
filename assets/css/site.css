@@ -213,3 +213,34 @@ a{color:inherit}
 .status{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
 .status--done{background:var(--blue);border-color:var(--blue);color:#fff}
 .status--run{border-color:var(--blue);color:var(--blue)}
+
+/* list icons instead of numbers (2026-12-29) */
+.row__n{display:block;line-height:0}
+.sc,.life__i svg{fill:none;stroke:var(--blue);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.sc .m{stroke:#3A4869}
+.sc .f{fill:var(--blue);stroke:none}
+.sc .w{fill:var(--ink);stroke:none}
+.sc .sp{transform-origin:16px 16px;animation:ic-spin 14s linear infinite}
+.sc .pu{transform-origin:16px 16px;animation:ic-pulse 2.8s ease-out infinite}
+.sc .bl{animation:ic-blink 2.4s ease-in-out infinite}
+.sc .fl{animation:ic-fly 2.4s ease-out infinite}
+.sc .fl2{animation:ic-fly2 2.4s ease-out infinite}
+.sc .ex{animation:ic-exhaust 2.1s ease-in infinite both}
+.sc .dr{stroke-dasharray:40;animation:ic-draw 4s ease-in-out infinite}
+.sc .wv{animation:ic-wave 3s ease-in-out infinite;transform-origin:16px 16px}
+.life__i{display:block;line-height:0;margin-top:-2px}
+.life__i svg{animation:ic-breathe 3.6s ease-in-out infinite}
+.life__rows--steps .life__row{position:relative}
+.life__rows--steps .life__row:not(:first-child)::before,.life__rows--steps .life__row:not(:last-child)::after{content:"";position:absolute;left:37px;width:1.5px;background:#2F4478}
+.life__rows--steps .life__row:not(:first-child)::before{top:-14px;height:30px}
+.life__rows--steps .life__row:not(:last-child)::after{top:58px;bottom:0}
+@keyframes ic-spin{to{transform:rotate(360deg)}}
+@keyframes ic-pulse{0%{transform:scale(.35);opacity:1}100%{transform:scale(1);opacity:0}}
+@keyframes ic-blink{0%,100%{opacity:.25}40%{opacity:1}}
+@keyframes ic-fly{0%{transform:translate(0,0);opacity:1}90%,100%{transform:translate(11px,-9px);opacity:0}}
+@keyframes ic-fly2{0%{transform:translate(0,0);opacity:1}90%,100%{transform:translate(-8px,7px);opacity:0}}
+@keyframes ic-exhaust{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(18px,0);opacity:0}}
+@keyframes ic-draw{0%{stroke-dashoffset:40}60%,100%{stroke-dashoffset:0}}
+@keyframes ic-wave{0%,100%{transform:scaleY(1)}50%{transform:scaleY(-1)}}
+@keyframes ic-breathe{0%,100%{opacity:.6}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.sc *,.life__i svg{animation:none!important}.sc .pu{opacity:.4}}
